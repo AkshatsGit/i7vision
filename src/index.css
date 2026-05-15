@@ -172,6 +172,7 @@ nav {
   max-width: 900px;
   position: relative;
   width: 100%;
+  z-index: 10; /* stay above the bg image */
 }
 
 .hero-subtitle {

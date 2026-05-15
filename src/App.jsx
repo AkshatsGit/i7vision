@@ -21,6 +21,7 @@ import goldsImg from './assets/goldsgym.jpg';
 import dlfImg from './assets/dlf.webp';
 import zomatoImg from './assets/zomato.webp';
 import fastrackImg from './assets/fastrack.webp';
+import heroMarketingImg from './assets/hero_marketing_bg.png';
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 50 },
@@ -147,6 +148,31 @@ function App() {
 
       {/* Hero Section */}
       <section className="hero" id="home">
+        {/* Marketing BG Image - right side */}
+        <div style={{
+          position: 'absolute',
+          right: 0,
+          top: 0,
+          width: '55%',
+          height: '100%',
+          zIndex: 1,
+          pointerEvents: 'none'
+        }}>
+          <img
+            src={heroMarketingImg}
+            alt="Product marketing shoot"
+            style={{
+              width: '100%',
+              height: '100%',
+              objectFit: 'cover',
+              objectPosition: 'center',
+              maskImage: 'linear-gradient(to right, transparent 0%, rgba(0,0,0,0.6) 30%, rgba(0,0,0,0.9) 70%, rgba(0,0,0,0.7) 100%)',
+              WebkitMaskImage: 'linear-gradient(to right, transparent 0%, rgba(0,0,0,0.6) 30%, rgba(0,0,0,0.9) 70%, rgba(0,0,0,0.7) 100%)',
+              opacity: 0.55,
+              mixBlendMode: 'luminosity'
+            }}
+          />
+        </div>
         <div className="container">
           <motion.div 
             className="hero-content"
