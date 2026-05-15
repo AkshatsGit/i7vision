@@ -371,22 +371,22 @@ function App() {
           </motion.div>
           <motion.div className="why-grid" variants={fadeInUp}>
             <div className="why-item">
-              <div className="why-item-num">01 // In-House Studio</div>
+              <div className="why-item-num">01 · In-House Studio</div>
               <h4>Zero Outsourcing</h4>
               <p>Your content is crafted by our expert team on professional cinematic equipment — ensuring absolute quality control.</p>
             </div>
             <div className="why-item">
-              <div className="why-item-num">02 // Elite Portfolio</div>
+              <div className="why-item-num">02 · Elite Portfolio</div>
               <h4>Proven Authority</h4>
               <p>We've shaped the digital presence for premium brands like Olympia Gym, Gold's Gym, Fasttrack, DLF & Zomato.</p>
             </div>
             <div className="why-item">
-              <div className="why-item-num">03 // Data-Driven</div>
+              <div className="why-item-num">03 · Data-Driven</div>
               <h4>Performance First</h4>
               <p>Every aesthetic decision is backed by analytics. Campaigns driven by real revenue metrics — not vanity likes.</p>
             </div>
             <div className="why-item">
-              <div className="why-item-num">04 // End-to-End</div>
+              <div className="why-item-num">04 · End-to-End</div>
               <h4>Holistic Solutions</h4>
               <p>From strategic ideation to production, distribution, and optimization, we handle the entire digital ecosystem.</p>
             </div>
