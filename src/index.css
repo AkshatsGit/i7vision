@@ -19,11 +19,18 @@
   scroll-behavior: smooth;
 }
 
+html, body {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
 body {
   font-family: 'Inter', sans-serif;
   background-color: var(--color-bg);
   color: var(--color-text);
-  overflow-x: hidden;
 }
 
 /* Typography */
@@ -97,8 +104,8 @@ h1, h2, h3, h4, h5, h6 {
   position: fixed;
   top: 0;
   left: 0;
-  width: 100vw;
-  height: 100vh;
+  width: 100%;
+  height: 100%;
   z-index: 0;
   pointer-events: none;
 }
@@ -166,6 +173,7 @@ nav {
   position: relative;
   padding-top: 5rem;
   z-index: 10;
+  overflow: hidden;
 }
 
 .hero > .container {
@@ -610,8 +618,8 @@ nav {
   position: fixed;
   top: 0;
   left: 0;
-  width: 100vw;
-  height: 100vh;
+  width: 100%;
+  height: 100%;
   z-index: 0;
   pointer-events: none;
   background: 
@@ -637,7 +645,7 @@ nav {
 .sparkle-container {
   position: fixed;
   top: 0; left: 0;
-  width: 100vw; height: 100vh;
+  width: 100%; height: 100%;
   z-index: 0;
   pointer-events: none;
   overflow: hidden;
@@ -666,6 +674,7 @@ nav {
 @media (max-width: 1024px) {
   .hero-title { font-size: 4rem; }
   .who-we-are { flex-direction: column; gap: 4rem; }
+  .services-grid { grid-template-columns: repeat(2, 1fr); }
   .clients-wrapper { flex-direction: column; height: auto; }
   .client-card { padding: 4rem 2rem; }
   .why-section { flex-direction: column; padding: 3rem; }
@@ -675,18 +684,22 @@ nav {
 }
 
 @media (max-width: 768px) {
-  .nav-links { gap: 1rem; }
-  .nav-links a { font-size: 0.7rem; }
+  .nav-container { flex-direction: column; gap: 0.8rem; }
+  .nav-links { gap: 0.8rem; flex-wrap: wrap; justify-content: center; }
+  .nav-links a { font-size: 0.75rem; }
   .nav-logo { font-size: 1.2rem; }
   .hero { padding-top: 8rem; }
-  .hero-title { font-size: 3.5rem; line-height: 1.2; margin-bottom: 1rem; }
+  .hero-title { font-size: clamp(2.5rem, 8vw, 3.5rem); line-height: 1.2; margin-bottom: 1rem; }
   .hero-tagline { font-size: 1.1rem; margin-bottom: 2rem; }
+  .hero > .container { padding-left: 1rem; }
   .section-title, .who-we-are-title { font-size: 2.5rem; }
+  .who-we-are-stats { flex-wrap: wrap; justify-content: center; gap: 1.5rem; text-align: center; }
   .stat-item h3 { font-size: 2.5rem; }
-  .who-we-are-right { padding: 2rem; }
+  .who-we-are-right { padding: 2rem 1rem; }
   .feature-card { flex-direction: column; align-items: flex-start; gap: 1rem; }
+  .services-grid { grid-template-columns: 1fr; }
   .footer-title { font-size: 3rem; margin-bottom: 3rem; }
   .footer-right h2 { font-size: 3rem; }
-  .why-left { font-size: 3rem; margin-bottom: 2rem; }
+  .why-left { font-size: 3rem; margin-bottom: 2rem; text-align: center; }
   .container { padding: 0 1rem; }
 }
